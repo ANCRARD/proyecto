@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contáctanos en Patitas Felices para adopciones, donaciones, voluntariado o cualquier consulta.">
+    <title>Contacto | Patitas Felices</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="components.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a class="logo" href="index.html">
+            <img src="img/icons/logo_patitasfelices.png" alt="Logo Patitas Felices">
+            Patitas Felices
+        </a>
+        <div class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="adoptar.html">Adoptar</a>
+            <a href="perfil.html">Perfil</a>
+            <a href="contacto.html" class="active">Contacto</a>
+            <a href="adoptar.html" class="btn-adopta">🐾 Adopta Hoy</a>
+        </div>
+    </nav>
+
+    <header class="cabecera-pagina">
+        <nav class="breadcrumb" aria-label="Navegación">
+            <a href="index.html">Inicio</a>
+            <span>›</span>
+            <span>Contacto</span>
+        </nav>
+        <h1>Contáctanos</h1>
+        <p>Estamos aquí para responder tus preguntas sobre adopción, donaciones y voluntariado.</p>
+    </header>
+
+    <main>
+        <section class="seccion seccion-gris">
+            <div class="contacto-layout">
+
+                <aside class="contacto-info">
+                    <h2>Hablemos</h2>
+                    <p>
+                        Ya sea que quieras adoptar, donar, ser voluntario o simplemente obtener más información,
+                        estamos felices de escucharte. Respondemos en menos de 24 horas.
+                    </p>
+
+                    <div class="dato-contacto">
+                        <div class="dato-icono">📞</div>
+                        <div class="dato-texto">
+                            <strong>Teléfono</strong>
+                            <a href="tel:+5713456789">+57 1 345 6789</a>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <div class="dato-icono">📧</div>
+                        <div class="dato-texto">
+                            <strong>Correo electrónico</strong>
+                            <a href="mailto:info@patitasfelices.org">info@patitasfelices.org</a>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <div class="dato-icono">📍</div>
+                        <div class="dato-texto">
+                            <strong>Dirección</strong>
+                            <span>Calle 45 #12-34, Bogotá, Colombia</span>
+                        </div>
+                    </div>
+
+                    <div class="dato-contacto">
+                        <div class="dato-icono">🕐</div>
+                        <div class="dato-texto">
+                            <strong>Horario de atención</strong>
+                            <span>Lunes a Sábado · 8:00 am – 5:00 pm</span>
+                        </div>
+                    </div>
+
+                    <p style="font-size:0.85rem; font-weight:600; margin-bottom:0.6rem;">Síguenos en redes</p>
+                    <div class="redes">
+                        <a href="#" class="red">📸 Instagram</a>
+                        <a href="#" class="red">📘 Facebook</a>
+                        <a href="#" class="red">🎵 TikTok</a>
+                        <a href="#" class="red">▶️ YouTube</a>
+                    </div>
+                </aside>
+
+                <div class="formulario-caja">
+
+                    <p style="font-size:0.84rem; color:#4b5563; margin-bottom:1.4rem;">
+                        Los campos con <span style="color:#dc2626; font-weight:700;">*</span> son obligatorios.
+                    </p>
+
+                    <form action="#" method="post">
+
+                        <div class="fila-doble">
+                            <div class="campo">
+                                <label for="nombre">Nombre <span class="obligatorio">*</span></label>
+                                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                                <span class="mensaje-campo ok">✓ Campo correcto</span>
+                                <span class="mensaje-campo error">Este campo es obligatorio.</span>
+                            </div>
+
+                            <div class="campo">
+                                <label for="apellidos">Apellidos <span class="obligatorio">*</span></label>
+                                <input type="text" id="apellidos" name="apellidos" placeholder="Tus apellidos" required>
+                                <span class="mensaje-campo error">Este campo es obligatorio.</span>
+                                <span class="mensaje-campo ok">✓ Campo correcto</span>
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="ciudad">Ciudad <span class="obligatorio">*</span></label>
+                            <input type="text" id="ciudad" name="ciudad" placeholder="Tu ciudad de residencia" required>
+                            <span class="mensaje-campo error">Por favor indica tu ciudad.</span>
+                            <span class="mensaje-campo ok">✓ Ciudad válida</span>
+                        </div>
+
+                        <div class="fila-doble">
+                            <div class="campo">
+                                <label for="email">Correo electrónico <span class="obligatorio">*</span></label>
+                                <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                                <span class="mensaje-campo error">Ingresa un correo válido.</span>
+                                <span class="mensaje-campo ok">✓ Correo válido</span>
+                            </div>
+                            <div class="campo">
+                                <label for="telefono">Teléfono</label>
+                                <input type="tel" id="telefono" name="telefono" placeholder="+57 300 000 0000">
+                            </div>
+                        </div>
+
+                        <div class="campo">
+                            <label for="tipo">Tipo de consulta <span class="obligatorio">*</span></label>
+                            <select id="tipo" name="tipo" required>
+                                <option value="" disabled selected>— Selecciona una opción —</option>
+                                <option value="adopcion">Adopción</option>
+                                <option value="donacion">Donación</option>
+                                <option value="voluntariado">Voluntariado</option>
+                                <option value="informacion">Información General</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="mensaje">Mensaje <span class="obligatorio">*</span></label>
+                            <textarea id="mensaje" name="mensaje" placeholder="Escribe aquí tu consulta..." required minlength="20"></textarea>
+                            <span class="mensaje-campo error">El mensaje debe tener al menos 20 caracteres.</span>
+                            <span class="mensaje-campo ok">✓ Mensaje listo</span>
+                        </div>
+
+                        <button type="submit" class="btn btn-naranja">✉️ Enviar mensaje</button>
+                        <p style="font-size:0.77rem; color:#4b5563; margin-top:0.8rem;">
+                            Al enviar aceptas nuestra <a href="#" style="color:#2C5EAD;">política de privacidad</a>.
+                        </p>
+
+                    </form>
+
+
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-contenido">
+            <div class="footer-marca">
+                <a class="logo" href="index.html">
+                    <img src="img/icons/logo_patitasfelices.png" alt="Logo Patitas Felices">
+                    Patitas Felices
+                </a>
+                <p>Rescatamos vidas, construimos familias y promovemos la tenencia responsable.</p>
+            </div>
+            <nav class="footer-columna">
+                <h4>Páginas</h4>
+                <ul>
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="adoptar.html">Adoptar</a></li>
+                    <li><a href="perfil.html">Perfil Animal</a></li>
+                    <li><a href="contacto.html">Contacto</a></li>
+                </ul>
+            </nav>
+            <div class="footer-columna">
+                <h4>Contacto</h4>
+                <ul>
+                    <li><a href="mailto:info@patitasfelices.org">📧 info@patitasfelices.org</a></li>
+                    <li><a href="tel:+5713456789">📞 +57 1 345 6789</a></li>
+                    <li><span>📍 Bogotá, Colombia</span></li>
+                </ul>
+            </div>
+            <div class="footer-columna">
+                <h4>Síguenos</h4>
+                <ul>
+                    <li><a href="#">📸 Instagram</a></li>
+                    <li><a href="#">📘 Facebook</a></li>
+                    <li><a href="#">🎵 TikTok</a></li>
+                    <li><a href="#">▶️ YouTube</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-base">
+            <p>© 2026 Patitas Felices. Todos los derechos reservados.</p>
+            <p>Desarrollado por <a href="#">Camilo Duarte</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
